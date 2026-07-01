@@ -1,0 +1,11 @@
+# Development overrides — stacked on compose.yaml for dev only.
+# Bind-mounts the package source for live edits; an anonymous volume keeps the
+# container's /app/.venv from being shadowed by the host.
+#
+# Usage: BUILD_TARGET=dev docker compose -f compose.yaml -f compose.dev.override.yml up
+
+services:
+  app:
+    volumes:
+      - ./src/app:/app/src/app
+      - /app/.venv

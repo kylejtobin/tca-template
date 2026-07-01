@@ -1,0 +1,11 @@
+{
+  "reportImportCycles": "none",
+  "reportImplicitStringConcatenation": "none",
+  "reportUnannotatedClassAttribute": "none",
+  "reportMissingTypeStubs": "none",
+  "exclude": [
+    ".venv",
+    "tests",
+    ".claude"
+  ]
+}

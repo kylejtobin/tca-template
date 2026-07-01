@@ -1,0 +1,19 @@
+# Keep the build context lean. pyproject.toml, uv.lock, and src/ are needed.
+.git
+.gitignore
+.venv
+**/.venv
+__pycache__/
+**/__pycache__/
+*.py[cod]
+.claude
+.vscode
+.pytest_cache
+.basedpyright
+.pyright
+docs
+tests
+*.mdx
+Dockerfile
+compose*.yml
+compose*.yaml

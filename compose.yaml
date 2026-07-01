@@ -1,0 +1,14 @@
+# Application stack. The `app` service is the Python app, built from the
+# multi-stage Dockerfile. BUILD_TARGET selects prod (default) or dev.
+#
+# Dev: BUILD_TARGET=dev docker compose -f compose.yaml -f compose.dev.override.yml up
+
+name: app
+
+services:
+  app:
+    build:
+      context: .
+      target: ${BUILD_TARGET:-prod}
+    restart: unless-stopped
+    stop_grace_period: 10s
