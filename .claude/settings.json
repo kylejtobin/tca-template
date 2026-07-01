@@ -9,5 +9,10 @@
       "WebSearch(*)",
       "Agent(*)"
     ]
-  }
+  },
+  "attribution": {
+    "commit": "",
+    "pr": ""
+  },
+  "includeCoAuthoredBy": false
 }
