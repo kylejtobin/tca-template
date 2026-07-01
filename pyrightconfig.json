@@ -3,8 +3,11 @@
   "reportImplicitStringConcatenation": "none",
   "reportUnannotatedClassAttribute": "none",
   "reportMissingTypeStubs": "none",
+  "include": [
+    "src"
+  ],
   "exclude": [
-    ".venv",
+    "**/.venv",
     "tests",
     ".claude"
   ]
