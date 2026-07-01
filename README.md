@@ -6,6 +6,8 @@ A starting scaffold for building software *with* Type Construction Architecture 
 
 Use your main agent (Claude Code) exactly as [`CLAUDE.md`](CLAUDE.md) instructs. You state product intent and program meaning in plain language; the main agent orchestrates the build team and reviews their work against the construct cards. You do not hand-write the code under `src/`, and neither does the main agent.
 
+<p align="center"><img src="img/tca-construction-crew.png" alt="The TCA construction crew. The operator holds authority and acceptance and dispatches the main agent. The main agent orchestrates and writes no code: it sends the request to the plan agent, receives the returned plan, sets file targets and context, dispatches the build agents in graph order, and reviews. The plan agent works the construction worksheet, selects only whitelist constructs from the MCP skill cards, and emits a validated plan through tca_construction_plan, where an off-construct entry cannot enter. The build agents each render one construct of one type into one file from its card, one agent per type per file, stacked serially when a file takes several types. The source code flows to evidence, basedpyright and pytest, which returns to the operator. A block, a meaning no card carries or a construct that will not render, returns to the operator. The fifteen construct cards feed both the plan agent's selection and the build agents' form." width="680"></p>
+
 **The build team** (full loop in `CLAUDE.md`):
 
 - **plan agent** ([`.claude/agents/plan-agent.md`](.claude/agents/plan-agent.md)) — turns a need into a validated `Plan`: the list of constructs that carry each meaning, selected from the construct cards, never guessed. You hand it meanings, never construct names.
